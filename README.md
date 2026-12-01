@@ -24,6 +24,14 @@ written for the make.fun competition
 
 `main.py` is the whole engine; it talks to the make.fun environment over the
 HTTP protocol described in the competition rules (POST /game, POST /move).
+It is packed from a readable source file with the kit's own
+`makefun compress`, and the source ships beside the entry's transcripts.
+
+Local verification: the engine was played through the kit's practice
+environment against the calibrated house ladder (random play up to
+125k-node searches with endgame odds), and its move generation was
+cross-checked against the environment's legal-move lists with zero
+mismatches.
 
 ## License
 
